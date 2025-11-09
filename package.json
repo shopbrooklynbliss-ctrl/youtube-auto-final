@@ -1,0 +1,50 @@
+{
+  "name": "youtube-auto",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "next build",
+    "start": "NODE_ENV=production tsx server.ts",
+    "lint": "next lint",
+    "dev-next": "next dev",
+    "start-next": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "YouTube automation app using Next.js 14, Supabase, NextAuth, Google APIs, and DeepAI video.",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.80.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "cookie": "^1.0.2",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.3",
+    "express-rate-limit": "^8.2.1",
+    "googleapis": "^165.0.0",
+    "helmet": "^8.1.0",
+    "jose": "^6.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "next": "^14.2.33",
+    "next-auth": "^4.24.13",
+    "node-cron": "^4.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3",
+    "zod": "^4.1.12"
+  },
+  "optionalDependencies": {
+    "@deepai/video": "*"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.10.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
+    "tsx": "^4.20.6"
+  }
+}
